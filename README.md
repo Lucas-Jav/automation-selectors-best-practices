@@ -6,8 +6,8 @@ A practical guide for building **robust and maintainable selectors** in web auto
 
 ## 🌍 Languages
 
-* 🇺🇸 English: `/docs/en/selectors-guide.md`
-* 🇧🇷 Português: `/docs/pt/selectors-guide.md`
+* 🇺🇸 English: docs/en/selectors-guide.md
+* 🇧🇷 Português: docs/pt/selectors-guide.md
 
 ---
 
